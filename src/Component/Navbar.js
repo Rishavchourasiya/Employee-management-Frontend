@@ -11,7 +11,7 @@ class Navbar extends Component {
             <h2>Employee Management</h2>
           </div>
           <div className="nav-links">
-            <NavLink to="/home" className="nav-item" activeclassname="active">Home</NavLink>
+            <NavLink to="/" className="nav-item" activeclassname="active">Home</NavLink>
             <NavLink to="/signup" className="nav-item" activeclassname="active">Signup</NavLink>
             <NavLink to="/signin" className="nav-item" activeclassname="active">Signin</NavLink>
             <NavLink to="/add" className="nav-item" activeclassname="active">Add Employee</NavLink>
